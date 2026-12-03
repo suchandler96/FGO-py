@@ -166,7 +166,7 @@ def goto(quest):
     fgoDevice.device.perform(*((' ',(600,))if Detect(.6).isTerminal()else('S',(1500,))))
     reishift(quest)
     schedule.sleep(.5)
-    if quest[0] != 99:
+    if quest[0] != 6:
         for _ in range(4):
             if Detect(.4).isQuestListBegin():break
             fgoDevice.device.swipe((1000,200),(1000,600))
